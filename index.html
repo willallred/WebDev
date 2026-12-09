@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Will Allred's Utah national park wishlist, hiking video, and interactive park visitation dashboard.">
+  <title>Red Rock Weekends | Will Allred</title>
+  <link rel="stylesheet" href="CSS/index.css">
+</head>
+
+<body class="trails" id="top">
+  <header class="site-header">
+    <nav class="wrapper nav" aria-label="Main navigation">
+      <a class="brand" href="#top">Red Rock Weekends</a>
+      <div class="nav-links">
+        <a href="#park-data">Park data</a>
+        <a href="HTML/resume.html">Résumé</a>
+        <a href="HTML/game.html">The Joke Jar</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="wrapper page">
+    <!-- Block 1: Intro and original illustration -->
+    <div class="hero">
+      <p class="eyebrow">A Utah hiking wishlist</p>
+      <h1>Red Rock Weekends</h1>
+      <p class="lead">
+        If I had a free weekend for a Utah road trip, I’d pick one park and
+        spend more time on the trail than in the car. Here are three places
+        I’d put on the list.
+      </p>
+
+      <!-- This SVG is embedded as an image, so no extra file is needed. -->
+      <img class="landscape"
+        width="720" height="280"
+        alt="An illustrated red sandstone arch against a golden desert sunset"
+        src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 280'%3E%3Crect width='720' height='280' fill='%23ffdfa8'/%3E%3Ccircle cx='550' cy='84' r='41' fill='%23f59953'/%3E%3Cpath d='M0 193L140 105L244 184L350 118L493 189L620 118L720 168V280H0Z' fill='%23d28560'/%3E%3Cpath d='M0 248H720V280H0Z' fill='%23673e32'/%3E%3Cpath fill='%239b422d' fill-rule='evenodd' d='M169 250C186 219 196 133 241 99C290 61 351 65 389 103C426 139 431 209 455 250Z M228 250C246 188 252 138 288 125C321 113 351 126 367 164C378 190 386 226 401 250Z'/%3E%3C/svg%3E">
+    </div>
+
+    <!-- Block 2: Unordered list inside an ordered list -->
+    <div class="panel" id="trail-plan">
+      <h2>My weekend game plan</h2>
+      <ol>
+        <li>
+          Pick a park based on what I want to see:
+          <ul>
+            <li><strong>Zion:</strong> Steep canyon walls and big views.</li>
+            <li><strong>Bryce Canyon:</strong> Hoodoos and colorful rock layers.</li>
+            <li><strong>Arches:</strong> Sandstone arches and open desert.</li>
+          </ul>
+        </li>
+        <li>Compare trails by distance and elevation gain.</li>
+        <li>Pick one main hike and leave time to explore.</li>
+      </ol>
+    </div>
+
+    <!-- Block 3: Embedded YouTube video -->
+    <div class="panel">
+      <h2>What goes in the backpack?</h2>
+      <p>The Hungry Hiker walks through the Ten Essentials for hiking.</p>
+      <iframe class="video"
+        src="https://www.youtube.com/embed/U7nkTs53IA8"
+        title="The Hungry Hiker: What Are the 10 Essentials?"
+        loading="lazy"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen></iframe>
+      <p><a href="https://www.youtube.com/watch?v=U7nkTs53IA8">Watch on YouTube</a></p>
+    </div>
+
+    <!-- Block 4: Live Tableau dashboard and on-page anchor target -->
+    <div class="panel" id="park-data">
+      <h2>National parks by the numbers</h2>
+      <p>Explore how visitation to U.S. national parks has changed over time.</p>
+      <iframe class="tableau"
+        src="https://public.tableau.com/views/USNationalParksVisitationTrends/Dashboard?:embed=yes&amp;:showVizHome=no"
+        title="Interactive Tableau dashboard: US National Parks Visitation Trends"
+        loading="lazy"
+        allowfullscreen></iframe>
+      <p>
+        <a href="https://public.tableau.com/app/profile/kinsey.n.miller/viz/USNationalParksVisitationTrends/Dashboard">
+          Open the dashboard in Tableau Public
+        </a>
+      </p>
+    </div>
+
+    <div class="panel app-link">
+      <h2>Take a trail break</h2>
+      <p>Guess the punchline before the jar gives it away.</p>
+      <a class="button-link" href="HTML/game.html">Play The Joke Jar</a>
+    </div>
+  </main>
+
+  <footer class="wrapper footer">
+    <a href="#top">Back to top</a>
+  </footer>
+</body>
+</html>
+</body>
+</html>
